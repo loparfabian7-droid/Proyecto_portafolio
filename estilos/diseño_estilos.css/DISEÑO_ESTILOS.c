@@ -17,6 +17,15 @@ p {
 
 ul {
     background: #9f9898ff;
+
+
     padding: 10px;
     border-radius: 10px;
 }
+ul {
+    border: 1px solid #d1dbb5ff;
+    background-color: #ad8282ff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
